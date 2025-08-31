@@ -102,6 +102,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.1.1"
+<<<<<<< HEAD
   build:
     dependency: transitive
     description:
@@ -166,6 +167,8 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "8.11.1"
+=======
+>>>>>>> 6790dc7fd2ecb9813e0b65907e1b55cc432058cb
   characters:
     dependency: transitive
     description:
@@ -174,6 +177,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.3.0"
+<<<<<<< HEAD
   checked_yaml:
     dependency: transitive
     description:
@@ -182,6 +186,8 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.0.3"
+=======
+>>>>>>> 6790dc7fd2ecb9813e0b65907e1b55cc432058cb
   clock:
     dependency: transitive
     description:
@@ -190,6 +196,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.1.1"
+<<<<<<< HEAD
   code_builder:
     dependency: transitive
     description:
@@ -198,6 +205,8 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "4.10.1"
+=======
+>>>>>>> 6790dc7fd2ecb9813e0b65907e1b55cc432058cb
   collection:
     dependency: transitive
     description:
@@ -206,6 +215,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.19.0"
+<<<<<<< HEAD
   convert:
     dependency: transitive
     description:
@@ -214,6 +224,8 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "3.1.2"
+=======
+>>>>>>> 6790dc7fd2ecb9813e0b65907e1b55cc432058cb
   crypto:
     dependency: transitive
     description:
@@ -230,6 +242,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.0.8"
+<<<<<<< HEAD
   dart_style:
     dependency: transitive
     description:
@@ -238,6 +251,8 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.3.8"
+=======
+>>>>>>> 6790dc7fd2ecb9813e0b65907e1b55cc432058cb
   fake_async:
     dependency: transitive
     description:
@@ -293,6 +308,7 @@ packages:
     description: flutter
     source: sdk
     version: "0.0.0"
+<<<<<<< HEAD
   frontend_server_client:
     dependency: transitive
     description:
@@ -301,6 +317,8 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "4.0.0"
+=======
+>>>>>>> 6790dc7fd2ecb9813e0b65907e1b55cc432058cb
   get:
     dependency: "direct main"
     description:
@@ -309,6 +327,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "4.7.2"
+<<<<<<< HEAD
   glob:
     dependency: transitive
     description:
@@ -349,6 +368,8 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.0.1"
+=======
+>>>>>>> 6790dc7fd2ecb9813e0b65907e1b55cc432058cb
   http:
     dependency: transitive
     description:
@@ -357,6 +378,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.4.0"
+<<<<<<< HEAD
   http_multi_server:
     dependency: transitive
     description:
@@ -365,6 +387,8 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "3.2.2"
+=======
+>>>>>>> 6790dc7fd2ecb9813e0b65907e1b55cc432058cb
   http_parser:
     dependency: transitive
     description:
@@ -373,6 +397,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "4.1.2"
+<<<<<<< HEAD
   io:
     dependency: transitive
     description:
@@ -397,6 +422,8 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "4.9.0"
+=======
+>>>>>>> 6790dc7fd2ecb9813e0b65907e1b55cc432058cb
   leak_tracker:
     dependency: transitive
     description:
@@ -421,6 +448,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "3.0.1"
+<<<<<<< HEAD
   like_button:
     dependency: "direct main"
     description:
@@ -429,6 +457,8 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.1.0"
+=======
+>>>>>>> 6790dc7fd2ecb9813e0b65907e1b55cc432058cb
   lints:
     dependency: transitive
     description:
@@ -437,6 +467,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "5.1.1"
+<<<<<<< HEAD
   logging:
     dependency: transitive
     description:
@@ -453,6 +484,8 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "0.1.3-main.0"
+=======
+>>>>>>> 6790dc7fd2ecb9813e0b65907e1b55cc432058cb
   matcher:
     dependency: transitive
     description:
@@ -477,6 +510,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.15.0"
+<<<<<<< HEAD
   mime:
     dependency: transitive
     description:
@@ -485,6 +519,8 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.0.0"
+=======
+>>>>>>> 6790dc7fd2ecb9813e0b65907e1b55cc432058cb
   nested:
     dependency: transitive
     description:
@@ -493,6 +529,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.0.0"
+<<<<<<< HEAD
   package_config:
     dependency: transitive
     description:
@@ -501,6 +538,8 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.2.0"
+=======
+>>>>>>> 6790dc7fd2ecb9813e0b65907e1b55cc432058cb
   path:
     dependency: transitive
     description:
@@ -573,6 +612,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.1.8"
+<<<<<<< HEAD
   pool:
     dependency: transitive
     description:
@@ -581,6 +621,8 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.5.1"
+=======
+>>>>>>> 6790dc7fd2ecb9813e0b65907e1b55cc432058cb
   provider:
     dependency: "direct main"
     description:
@@ -589,6 +631,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "6.1.5"
+<<<<<<< HEAD
   pub_semver:
     dependency: transitive
     description:
@@ -621,11 +664,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "3.0.0"
+=======
+>>>>>>> 6790dc7fd2ecb9813e0b65907e1b55cc432058cb
   sky_engine:
     dependency: transitive
     description: flutter
     source: sdk
     version: "0.0.0"
+<<<<<<< HEAD
   source_gen:
     dependency: transitive
     description:
@@ -642,6 +688,8 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.3.5"
+=======
+>>>>>>> 6790dc7fd2ecb9813e0b65907e1b55cc432058cb
   source_span:
     dependency: transitive
     description:
@@ -674,6 +722,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.1.2"
+<<<<<<< HEAD
   stream_transform:
     dependency: transitive
     description:
@@ -682,6 +731,8 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.1.1"
+=======
+>>>>>>> 6790dc7fd2ecb9813e0b65907e1b55cc432058cb
   string_scanner:
     dependency: transitive
     description:
@@ -714,6 +765,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "0.7.3"
+<<<<<<< HEAD
   timing:
     dependency: transitive
     description:
@@ -722,6 +774,8 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.0.2"
+=======
+>>>>>>> 6790dc7fd2ecb9813e0b65907e1b55cc432058cb
   typed_data:
     dependency: transitive
     description:
@@ -754,6 +808,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "14.3.0"
+<<<<<<< HEAD
   watcher:
     dependency: transitive
     description:
@@ -762,6 +817,8 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.1.3"
+=======
+>>>>>>> 6790dc7fd2ecb9813e0b65907e1b55cc432058cb
   web:
     dependency: transitive
     description:
@@ -770,6 +827,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.1.1"
+<<<<<<< HEAD
   web_socket:
     dependency: transitive
     description:
@@ -786,6 +844,8 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "3.0.3"
+=======
+>>>>>>> 6790dc7fd2ecb9813e0b65907e1b55cc432058cb
   xdg_directories:
     dependency: transitive
     description:
@@ -794,6 +854,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.1.0"
+<<<<<<< HEAD
   yaml:
     dependency: transitive
     description:
@@ -802,6 +863,8 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "3.1.3"
+=======
+>>>>>>> 6790dc7fd2ecb9813e0b65907e1b55cc432058cb
 sdks:
   dart: ">=3.6.1 <4.0.0"
   flutter: ">=3.27.0"
